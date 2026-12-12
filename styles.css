@@ -1,13 +1,15 @@
-<body>
-   <style>
-      p{
-          
-         background-color: purple;
-         font-family: Arial, sans-serif;
-         font-weight: bold;
-         text-align: center;
-         font-size: 26px;
-           color:yellow;           
+body {
+  background-color: purple;
+  color: yellow;
 }
-    </style>
-</body>
+
+p {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-align: center;
+  font-size: 26px;
+}
+
+a {
+  color: yellow;
+}
