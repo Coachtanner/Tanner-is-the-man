@@ -1,11 +1,7 @@
-<body>
-<p> {
+body {
      background-color: purple;
      font-family: Arial, sans-serif;
-     font-weight: bold
-     text-align: center
-     font-size: 26px
+     font-weight: bold;
+     text-align: center;
+     font-size: 26px;
 }
-
-
-
